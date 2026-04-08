@@ -1,0 +1,33 @@
+#header, #footer {
+    background-color: #34495e;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    clear: both;
+}
+
+#container {
+    width: 100%;
+    overflow: hidden; /* Contiene i float */
+}
+
+#nav {
+    float: left;
+    width: 20%;
+    background-color: #ecf0f1;
+    height: 300px;
+}
+
+#content {
+    float: left;
+    width: 60%;
+    background-color: #ffffff;
+    height: 300px;
+}
+
+#sidebar {
+    float: left;
+    width: 20%;
+    background-color: #bdc3c7;
+    height: 300px;
+}

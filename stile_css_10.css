@@ -1,0 +1,14 @@
+.parola-spostata{
+    position: absolute;
+    top:left;
+    left: 50px;
+    top: 100px;
+    background-color: aqua;
+}
+.parola-relativa{
+    position: relative;
+    top: left;
+    left: 50px;
+    top: 100px;
+    background-color: blueviolet;
+}

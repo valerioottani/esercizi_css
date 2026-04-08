@@ -1,0 +1,42 @@
+/* Selettore specifico per il paragrafo */
+p.spostato {
+    border-left: 10px solid #3498db;
+    border-right: 2px solid #bdc3c7;
+    padding: 15px;
+    margin: 20px 5%;
+}
+
+/* Selettore specifico per il contenitore */
+span.help-container {
+    position: relative;
+    display: inline-block;
+    cursor: help;
+}
+
+/* Selettore specifico per l'icona */
+span.icona-help {
+    background-color: #e74c3c;
+    color: white;
+    padding: 0 5px;
+    border-radius: 50%;
+}
+
+/* Selettore specifico per il tooltip (nascosto) */
+span.tooltip {
+    visibility: hidden;
+    position: absolute;
+    bottom: 125%;
+    left: 50%;
+    width: 200px;
+    margin-left: -100px;
+    background-color: #333;
+    color: #fff;
+    padding: 10px;
+    border-radius: 5px;
+    z-index: 100;
+}
+
+/* L'azione: quando passi sopra allo span contenitore, mostra lo span tooltip */
+span.help-container:hover span.tooltip {
+    visibility: visible !important;
+}

@@ -1,0 +1,29 @@
+/* 1. Stile del contenitore del menu (lo sfondo) */
+#menu-navigazione {
+    background-color: #333;   /* Sfondo scuro */
+    width: 200px;
+    padding: 20px;
+    list-style-image: url('https://cdn-icons-png.flaticon.com/16/1828/1828640.png'); /* Immagine come marcatore */
+    padding-left: 2%;
+}
+
+/* 2. Gestione dei link DENTRO il menu (diversi da quelli fuori) */
+#menu-navigazione li a {
+    color: white;             /* Testo bianco */
+    text-decoration: none;    /* Togliamo la sottolineatura */
+    font-family: Arial, sans-serif;
+    display: block;           /* Rende cliccabile tutta l'area */
+    padding: 5px 0;
+}
+
+/* 3. Pseudo-classi (sperimentazione richiesta) */
+#menu-navigazione li a:hover {
+    color: #23ae66;           /* Diventa giallo quando ci passi sopra col mouse */
+    font-weight: bold;
+    padding-left: 10px;       /* Piccolo effetto movimento */
+}
+
+/* 4. Link generico fuori dal menu (rimane quello standard del browser) */
+p a {
+    color: blue;
+}

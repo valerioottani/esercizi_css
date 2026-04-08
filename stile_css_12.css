@@ -1,0 +1,27 @@
+/* Stile per il layout moderno */
+#container-pos {
+    width: 100%;
+    background-color: #dfe6e9;
+    padding: 10px;
+}
+
+#header-pos {
+    background-color: #0984e3;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+#menu-pos {
+    float: left;
+    width: 25%;
+    background-color: #b2bec3;
+    height: 100px;
+}
+
+#main-pos {
+    float: right;
+    width: 70%;
+    background-color: #ffffff;
+    height: 100px;
+}

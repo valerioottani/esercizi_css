@@ -1,0 +1,25 @@
+/* Selettore per la classe con le maiuscole come nel tuo HTML */
+.Numeri-Romani {
+    list-style-type: upper-roman; /* Trasforma 1, 2, 3 in I, II, III */
+    color: blue;
+}
+
+/* Selettore per la classe cibo */
+.cibo {
+    list-style-image: url('https://cdn-icons-png.flaticon.com/16/1828/1828640.png'); 
+    list-style-position: inside; /* Sposta il quadratino verso il testo */
+    color: green;
+}
+
+/* Selettore per la lista di definizione (DL) */
+.lista-speciale dt {
+    font-weight: bold;
+    color: orange;
+    margin-top: 10px;
+}
+
+.lista-speciale dd {
+    font-style: italic;
+    color: gray;
+    margin-bottom: 5px;
+}
